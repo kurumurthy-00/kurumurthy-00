@@ -24,7 +24,9 @@ I'm a second-year student at the National Institute of Technology Karnataka (NIT
 | Arrays | ✅ Practised |
 | Strings | ✅ Practised |
 | Hashing | ✅ Practised |
+| Two pointers & sliding window | 🔄 In progress |
 | Sorting | 🔄 In progress |
+
 
 ## 📂 Featured Repository
 
