@@ -7,7 +7,7 @@ I'm a second-year student at the National Institute of Technology Karnataka (NIT
 ## 🚀 Currently
 
 - 📘 Practising Data Structures and Algorithms with Striver's sheet
-- 💻 Solved 80+ DSA problems
+- 💻 Solving DSA problems
 - 🌱 Learning Git and GitHub
 - 🎯 Looking for software engineering internship opportunities
 
